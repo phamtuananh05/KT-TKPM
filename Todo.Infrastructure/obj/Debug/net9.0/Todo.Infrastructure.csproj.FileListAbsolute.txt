@@ -1,0 +1,17 @@
+D:\KT-TKPM\Todo\Todo.Infrastructure\bin\Debug\net9.0\Todo.Infrastructure.deps.json
+D:\KT-TKPM\Todo\Todo.Infrastructure\bin\Debug\net9.0\Todo.Infrastructure.runtimeconfig.json
+D:\KT-TKPM\Todo\Todo.Infrastructure\bin\Debug\net9.0\Todo.Infrastructure.dll
+D:\KT-TKPM\Todo\Todo.Infrastructure\bin\Debug\net9.0\Todo.Infrastructure.pdb
+D:\KT-TKPM\Todo\Todo.Infrastructure\bin\Debug\net9.0\Todo.Domain.dll
+D:\KT-TKPM\Todo\Todo.Infrastructure\bin\Debug\net9.0\Todo.Domain.pdb
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\Todo.Infrastructure.csproj.AssemblyReference.cache
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\Todo.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\Todo.Infrastructure.AssemblyInfoInputs.cache
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\Todo.Infrastructure.AssemblyInfo.cs
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\Todo.Infrastructure.csproj.CoreCompileInputs.cache
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\Todo.Inf.6F6EFB04.Up2Date
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\Todo.Infrastructure.dll
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\refint\Todo.Infrastructure.dll
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\Todo.Infrastructure.pdb
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\Todo.Infrastructure.genruntimeconfig.cache
+D:\KT-TKPM\Todo\Todo.Infrastructure\obj\Debug\net9.0\ref\Todo.Infrastructure.dll

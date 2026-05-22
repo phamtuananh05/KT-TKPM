@@ -1,0 +1,14 @@
+D:\KT-TKPM\Todo\Todo.Domain\bin\Debug\net9.0\Todo.Domain.deps.json
+D:\KT-TKPM\Todo\Todo.Domain\bin\Debug\net9.0\Todo.Domain.runtimeconfig.json
+D:\KT-TKPM\Todo\Todo.Domain\bin\Debug\net9.0\Todo.Domain.dll
+D:\KT-TKPM\Todo\Todo.Domain\bin\Debug\net9.0\Todo.Domain.pdb
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\Todo.Domain.csproj.AssemblyReference.cache
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\Todo.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\Todo.Domain.AssemblyInfoInputs.cache
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\Todo.Domain.AssemblyInfo.cs
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\Todo.Domain.csproj.CoreCompileInputs.cache
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\Todo.Domain.dll
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\refint\Todo.Domain.dll
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\Todo.Domain.pdb
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\Todo.Domain.genruntimeconfig.cache
+D:\KT-TKPM\Todo\Todo.Domain\obj\Debug\net9.0\ref\Todo.Domain.dll

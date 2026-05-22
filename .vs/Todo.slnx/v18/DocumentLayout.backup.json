@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KT-TKPM\\Todo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9C05F0A-BCF0-FE33-BA92-C61650F69036}|Todo.API\\Todo.API.csproj|d:\\kt-tkpm\\todo\\todo.api\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9C05F0A-BCF0-FE33-BA92-C61650F69036}|Todo.API\\Todo.API.csproj|solutionrelative:todo.api\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "D:\\KT-TKPM\\Todo\\Todo.API\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "Todo.API\\Controllers\\TodoController.cs",
+              "ToolTip": "D:\\KT-TKPM\\Todo\\Todo.API\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "Todo.API\\Controllers\\TodoController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T15:07:50.408Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

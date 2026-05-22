@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Todo.API/Todo.API.csproj" />
+  <Project Path="Todo.Application/Todo.Application.csproj" Id="ce73d18d-aebd-47db-98cc-530da8b9e89b" />
+  <Project Path="Todo.Domain/Todo.Domain.csproj" Id="4a9c3df0-fbe2-41d1-9672-21f8e58000c0" />
+  <Project Path="Todo.Infrastructure/Todo.Infrastructure.csproj" Id="186717b6-109e-451a-9f66-563a594f1f5b" />
+</Solution>
