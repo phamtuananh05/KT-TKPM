@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KT-TKPM\\EventDrivenArchitecture\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|d:\\kt-tkpm\\eventdrivenarchitecture\\bankapp\\bankapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|solutionrelative:bankapp\\bankapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|d:\\kt-tkpm\\eventdrivenarchitecture\\bankapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|solutionrelative:bankapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|d:\\kt-tkpm\\eventdrivenarchitecture\\bankapp\\data\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|solutionrelative:bankapp\\data\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|d:\\kt-tkpm\\eventdrivenarchitecture\\bankapp\\models\\fraudlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|solutionrelative:bankapp\\models\\fraudlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|d:\\kt-tkpm\\eventdrivenarchitecture\\bankapp\\models\\banktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|solutionrelative:bankapp\\models\\banktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|d:\\kt-tkpm\\eventdrivenarchitecture\\bankapp\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|solutionrelative:bankapp\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|d:\\kt-tkpm\\eventdrivenarchitecture\\bankapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F6122D3E-EE60-6667-BC5B-F8DDC71C8118}|BankApp\\BankApp.csproj|solutionrelative:bankapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankApp",
+              "DocumentMoniker": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\BankApp.csproj",
+              "RelativeDocumentMoniker": "BankApp\\BankApp.csproj",
+              "ToolTip": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\BankApp.csproj",
+              "RelativeToolTip": "BankApp\\BankApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-27T08:02:34.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Program.cs",
+              "RelativeDocumentMoniker": "BankApp\\Program.cs",
+              "ToolTip": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Program.cs",
+              "RelativeToolTip": "BankApp\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwC4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T07:31:13.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BankDbContext.cs",
+              "DocumentMoniker": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Data\\BankDbContext.cs",
+              "RelativeDocumentMoniker": "BankApp\\Data\\BankDbContext.cs",
+              "ToolTip": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Data\\BankDbContext.cs",
+              "RelativeToolTip": "BankApp\\Data\\BankDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvyUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T07:21:33.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FraudLog.cs",
+              "DocumentMoniker": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Models\\FraudLog.cs",
+              "RelativeDocumentMoniker": "BankApp\\Models\\FraudLog.cs",
+              "ToolTip": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Models\\FraudLog.cs",
+              "RelativeToolTip": "BankApp\\Models\\FraudLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T07:21:19.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BankTransaction.cs",
+              "DocumentMoniker": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Models\\BankTransaction.cs",
+              "RelativeDocumentMoniker": "BankApp\\Models\\BankTransaction.cs",
+              "ToolTip": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Models\\BankTransaction.cs",
+              "RelativeToolTip": "BankApp\\Models\\BankTransaction.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T07:21:05.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "BankApp\\Models\\Account.cs",
+              "ToolTip": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\Models\\Account.cs",
+              "RelativeToolTip": "BankApp\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T07:20:54.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\appsettings.json",
+              "RelativeDocumentMoniker": "BankApp\\appsettings.json",
+              "ToolTip": "D:\\KT-TKPM\\EventDrivenArchitecture\\BankApp\\appsettings.json",
+              "RelativeToolTip": "BankApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-27T07:13:00.89Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
